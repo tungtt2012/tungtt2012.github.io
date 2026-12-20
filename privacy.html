@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chính sách bảo mật — Susumu</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <style>
+    :root { --bg: #f4efe4; --card: #fffdf8; --ink: #1f2937; --muted: #5b6472; --accent: #b23b2e; --line: #e4dccb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 40px auto; padding: 0 20px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 32px; box-shadow: 0 12px 32px rgba(30,25,15,.07); }
+    h1 { margin-top: 0; font-size: 26px; }
+    h2 { font-size: 18px; margin-top: 22px; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); }
+    .back { margin-bottom: 16px; display: inline-block; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <a class="back" href="index.html">← Trang chủ Susumu</a>
+      <h1>Chính sách bảo mật / Privacy Policy</h1>
+      <p><strong>Cập nhật lần cuối:</strong> 20/12/2026</p>
+
+      <h2>1. Dữ liệu và quyền truy cập Google</h2>
+      <p>Ứng dụng <strong>Susumu</strong> chỉ yêu cầu đăng nhập tài khoản Google khi người dùng chủ động bật tính năng đồng bộ tiến trình học tập, với các quyền tối thiểu:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.appdata</code>: chỉ dùng để lưu và đọc tệp tiến trình học cá nhân (<code>susumu_sync_v1.json</code>) trong thư mục dữ liệu ứng dụng ẩn (<code>appDataFolder</code>) trên chính Google Drive của người dùng. Ứng dụng <strong>không</strong> đọc, sửa hay xóa bất kỳ tệp hoặc thư mục cá nhân nào khác trên Google Drive của bạn.</li>
+        <li><code>openid</code>, <code>email</code>, <code>profile</code>: chỉ dùng để hiển thị địa chỉ email/tên tài khoản đang kết nối trong phần Cài đặt của ứng dụng.</li>
+      </ul>
+
+      <h2>2. Lưu trữ &amp; Chia sẻ dữ liệu</h2>
+      <ul>
+        <li>Susumu chạy hoàn toàn cục bộ trên thiết bị của bạn (Windows / Android). Nhà phát triển không vận hành máy chủ trung gian thu thập dữ liệu học tập hay thông tin cá nhân.</li>
+        <li>Chúng tôi <strong>không</strong> bán, cho thuê hoặc chia sẻ dữ liệu người dùng cho bất kỳ bên thứ ba nào, và không dùng cho mục đích quảng cáo.</li>
+      </ul>
+
+      <h2>3. Ngắt kết nối &amp; Thu hồi quyền</h2>
+      <p>Bạn có thể bấm <strong>Ngắt kết nối</strong> trong phần Cài đặt của Susumu bất kỳ lúc nào, hoặc thu hồi quyền truy cập của ứng dụng trong mục Quản lý quyền truy cập bên thứ ba của tài khoản Google.</p>
+
+      <h2>4. Liên hệ</h2>
+      <p>Trang phát hành chính thức: <a href="https://github.com/tungtt2012/susumu-app">https://github.com/tungtt2012/susumu-app</a></p>
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:26px 0">
+      <h2>English Summary</h2>
+      <p>Susumu only requests Google OAuth access when you choose to sync your study progress across devices. It uses <code>drive.appdata</code> exclusively to store and sync your study progress file (<code>susumu_sync_v1.json</code>) inside your private hidden Google Drive application data folder, and <code>email</code>/<code>profile</code> to display your signed-in account. Susumu cannot access any other files on your Google Drive and does not collect, sell, or share personal data with third parties.</p>
+    </div>
+  </main>
+</body>
+</html>
