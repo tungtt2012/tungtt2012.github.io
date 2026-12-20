@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Susumu — Ứng dụng học tiếng Nhật</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <style>
+    :root { --bg: #f4efe4; --card: #fffdf8; --ink: #1f2937; --muted: #5b6472; --accent: #b23b2e; --line: #e4dccb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 780px; margin: 40px auto; padding: 0 20px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 32px; box-shadow: 0 12px 32px rgba(30,25,15,.07); }
+    .hero { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .hero img { width: 72px; height: 72px; border-radius: 16px; }
+    h1 { margin: 0; font-size: 28px; }
+    .sub { color: var(--muted); margin: 4px 0 0; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 8px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: #fff; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    ul { padding-left: 20px; color: var(--muted); }
+    footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <div class="hero">
+        <img src="icon.png" alt="Susumu">
+        <div>
+          <h1>Susumu (進む)</h1>
+          <p class="sub">Ứng dụng học và ôn tập tiếng Nhật trên Windows &amp; Android</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/tungtt2012/susumu-app/releases/latest">Tải phiên bản mới nhất (GitHub Releases)</a>
+        <a class="btn" href="privacy.html">Chính sách bảo mật / Privacy Policy</a>
+      </div>
+      <h2>Tính năng chính</h2>
+      <ul>
+        <li>Học từ vựng, Kanji (kèm thứ tự nét &amp; luyện viết), ngữ pháp, nghe hiểu và đề thi JLPT N5–N1 (Minna no Nihongo, Marugoto, Shinkanzen Master).</li>
+        <li>Phát âm chuẩn tiếng Nhật và luyện nghe theo danh sách phát.</li>
+        <li>Nhắc học định kỳ trên Windows và Android.</li>
+        <li>Tùy chọn đăng nhập Google để lưu và đồng bộ tiến trình học tập cá nhân vào thư mục ẩn riêng tư (<code>appDataFolder</code>) trên Google Drive.</li>
+      </ul>
+      <footer>
+        <span>Mã nguồn &amp; phát hành: <a href="https://github.com/tungtt2012/susumu-app">github.com/tungtt2012/susumu-app</a></span>
+        <span><a href="privacy.html">Chính sách bảo mật (Privacy Policy)</a></span>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
